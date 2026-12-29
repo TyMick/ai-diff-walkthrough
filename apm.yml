@@ -1,0 +1,6 @@
+name: ai-diff-walkthrough
+version: 1.0.0
+license: Apache-2.0
+author: Ty Mick
+description: Walk through a Git diff one idea at a time, with local code references and room for questions.
+targets: [copilot, codex]
