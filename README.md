@@ -14,7 +14,7 @@ For a single app, use `--target copilot` or `--target codex`.
 
 ## Try it
 
-Open a diff and ask your agent:
+Open a diff, paste it into the chat, or name a Git comparison in your request. For example:
 
 > Walk me through the changes on this branch compared with main. I know how the API works, but I'm new to the caching layer.
 
